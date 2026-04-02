@@ -1,0 +1,327 @@
+{
+    "detections": [
+        {
+            "class": "\u5750\u76f4",
+            "class_en": "upright",
+            "cls_id": 10,
+            "confidence": 0.939,
+            "bbox": {
+                "xmin": 414,
+                "ymin": 385,
+                "xmax": 495,
+                "ymax": 550
+            }
+        },
+        {
+            "class": "\u5750\u76f4",
+            "class_en": "upright",
+            "cls_id": 10,
+            "confidence": 0.9356,
+            "bbox": {
+                "xmin": 195,
+                "ymin": 380,
+                "xmax": 249,
+                "ymax": 482
+            }
+        },
+        {
+            "class": "\u5f2f\u8170",
+            "class_en": "bend",
+            "cls_id": 1,
+            "confidence": 0.9332,
+            "bbox": {
+                "xmin": 22,
+                "ymin": 439,
+                "xmax": 119,
+                "ymax": 570
+            }
+        },
+        {
+            "class": "\u5750\u76f4",
+            "class_en": "upright",
+            "cls_id": 10,
+            "confidence": 0.933,
+            "bbox": {
+                "xmin": 121,
+                "ymin": 414,
+                "xmax": 203,
+                "ymax": 558
+            }
+        },
+        {
+            "class": "\u5750\u76f4",
+            "class_en": "upright",
+            "cls_id": 10,
+            "confidence": 0.9264,
+            "bbox": {
+                "xmin": 507,
+                "ymin": 430,
+                "xmax": 589,
+                "ymax": 546
+            }
+        },
+        {
+            "class": "\u5750\u76f4",
+            "class_en": "upright",
+            "cls_id": 10,
+            "confidence": 0.9197,
+            "bbox": {
+                "xmin": 294,
+                "ymin": 429,
+                "xmax": 383,
+                "ymax": 562
+            }
+        },
+        {
+            "class": "\u5750\u76f4",
+            "class_en": "upright",
+            "cls_id": 10,
+            "confidence": 0.9135,
+            "bbox": {
+                "xmin": 357,
+                "ymin": 371,
+                "xmax": 410,
+                "ymax": 475
+            }
+        },
+        {
+            "class": "\u7761\u89c9",
+            "class_en": "sleep",
+            "cls_id": 8,
+            "confidence": 0.9086,
+            "bbox": {
+                "xmin": 30,
+                "ymin": 453,
+                "xmax": 79,
+                "ymax": 529
+            }
+        },
+        {
+            "class": "\u5750\u76f4",
+            "class_en": "upright",
+            "cls_id": 10,
+            "confidence": 0.8954,
+            "bbox": {
+                "xmin": 288,
+                "ymin": 377,
+                "xmax": 336,
+                "ymax": 479
+            }
+        },
+        {
+            "class": "\u770b\u4e66",
+            "class_en": "book",
+            "cls_id": 2,
+            "confidence": 0.8886,
+            "bbox": {
+                "xmin": 83,
+                "ymin": 549,
+                "xmax": 161,
+                "ymax": 589
+            }
+        },
+        {
+            "class": "\u62ac\u5934",
+            "class_en": "raise_head",
+            "cls_id": 6,
+            "confidence": 0.8753,
+            "bbox": {
+                "xmin": 432,
+                "ymin": 380,
+                "xmax": 467,
+                "ymax": 450
+            }
+        },
+        {
+            "class": "\u62ac\u5934",
+            "class_en": "raise_head",
+            "cls_id": 6,
+            "confidence": 0.8708,
+            "bbox": {
+                "xmin": 147,
+                "ymin": 411,
+                "xmax": 182,
+                "ymax": 480
+            }
+        },
+        {
+            "class": "\u770b\u4e66",
+            "class_en": "book",
+            "cls_id": 2,
+            "confidence": 0.8645,
+            "bbox": {
+                "xmin": 538,
+                "ymin": 532,
+                "xmax": 599,
+                "ymax": 572
+            }
+        },
+        {
+            "class": "\u4f7f\u7528\u624b\u673a",
+            "class_en": "Using_phone",
+            "cls_id": 0,
+            "confidence": 0.8622,
+            "bbox": {
+                "xmin": 326,
+                "ymin": 530,
+                "xmax": 356,
+                "ymax": 567
+            }
+        },
+        {
+            "class": "\u62ac\u5934",
+            "class_en": "raise_head",
+            "cls_id": 6,
+            "confidence": 0.8571,
+            "bbox": {
+                "xmin": 210,
+                "ymin": 376,
+                "xmax": 235,
+                "ymax": 421
+            }
+        },
+        {
+            "class": "\u62ac\u5934",
+            "class_en": "raise_head",
+            "cls_id": 6,
+            "confidence": 0.8457,
+            "bbox": {
+                "xmin": 370,
+                "ymin": 367,
+                "xmax": 397,
+                "ymax": 421
+            }
+        },
+        {
+            "class": "\u4f4e\u5934",
+            "class_en": "bow_head",
+            "cls_id": 3,
+            "confidence": 0.8454,
+            "bbox": {
+                "xmin": 316,
+                "ymin": 425,
+                "xmax": 354,
+                "ymax": 503
+            }
+        },
+        {
+            "class": "\u4f4e\u5934",
+            "class_en": "bow_head",
+            "cls_id": 3,
+            "confidence": 0.8446,
+            "bbox": {
+                "xmin": 516,
+                "ymin": 425,
+                "xmax": 558,
+                "ymax": 497
+            }
+        },
+        {
+            "class": "\u62ac\u5934",
+            "class_en": "raise_head",
+            "cls_id": 6,
+            "confidence": 0.8337,
+            "bbox": {
+                "xmin": 292,
+                "ymin": 374,
+                "xmax": 318,
+                "ymax": 425
+            }
+        },
+        {
+            "class": "\u770b\u624b\u673a",
+            "class_en": "phone",
+            "cls_id": 5,
+            "confidence": 0.8107,
+            "bbox": {
+                "xmin": 13,
+                "ymin": 564,
+                "xmax": 47,
+                "ymax": 588
+            }
+        },
+        {
+            "class": "\u5750\u76f4",
+            "class_en": "upright",
+            "cls_id": 10,
+            "confidence": 0.8081,
+            "bbox": {
+                "xmin": 135,
+                "ymin": 387,
+                "xmax": 170,
+                "ymax": 481
+            }
+        },
+        {
+            "class": "\u62ac\u5934",
+            "class_en": "raise_head",
+            "cls_id": 6,
+            "confidence": 0.7962,
+            "bbox": {
+                "xmin": 142,
+                "ymin": 383,
+                "xmax": 167,
+                "ymax": 424
+            }
+        },
+        {
+            "class": "\u770b\u624b\u673a",
+            "class_en": "phone",
+            "cls_id": 5,
+            "confidence": 0.7866,
+            "bbox": {
+                "xmin": 436,
+                "ymin": 538,
+                "xmax": 457,
+                "ymax": 563
+            }
+        },
+        {
+            "class": "\u770b\u624b\u673a",
+            "class_en": "phone",
+            "cls_id": 5,
+            "confidence": 0.7545,
+            "bbox": {
+                "xmin": 384,
+                "ymin": 468,
+                "xmax": 400,
+                "ymax": 486
+            }
+        },
+        {
+            "class": "\u770b\u624b\u673a",
+            "class_en": "phone",
+            "cls_id": 5,
+            "confidence": 0.7355,
+            "bbox": {
+                "xmin": 202,
+                "ymin": 475,
+                "xmax": 216,
+                "ymax": 494
+            }
+        },
+        {
+            "class": "\u770b\u4e66",
+            "class_en": "book",
+            "cls_id": 2,
+            "confidence": 0.7113,
+            "bbox": {
+                "xmin": 216,
+                "ymin": 475,
+                "xmax": 240,
+                "ymax": 496
+            }
+        }
+    ],
+    "inference_time": "107.9ms",
+    "category_counts": {
+        "\u5750\u76f4": 8,
+        "\u5f2f\u8170": 1,
+        "\u7761\u89c9": 1,
+        "\u770b\u4e66": 3,
+        "\u62ac\u5934": 6,
+        "\u4f7f\u7528\u624b\u673a": 1,
+        "\u4f4e\u5934": 2,
+        "\u770b\u624b\u673a": 4
+    }
+}

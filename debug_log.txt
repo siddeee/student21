@@ -1,0 +1,71 @@
+
+--- Process Video File Request ---
+fast_mode: True, session_id: 29cf4af447f8446a8771a5aeb5b21cbf
+duration_override (raw): 1.433949
+video_path: temp_videos/da035dcfa36d4568976790543dc5fb16.mp4
+src_fps: 15.0, src_frame_count: 150
+fps_override: None, cap_rec_fps: 30.0
+Using duration_override: 1.433949, fps_out: 15.0 -> frames_needed: 22
+--- Process Video File Request ---
+fast_mode: True, session_id: c04bd8eb91554c85b9b8fab6e0d4bae4
+duration_override (raw): 1.424899
+video_path: temp_videos/08af812ede9843df97563c22210872d3.mp4
+src_fps: 15.0, src_frame_count: 150
+fps_override: None, cap_rec_fps: 30.0
+Using duration_override: 1.424899, fps_out: 15.0 -> frames_needed: 21
+--- Process Video File Request ---
+fast_mode: True, session_id: c30350a3932e432c8c832d35005106d4
+duration_override (raw): 1.808414
+video_path: temp_videos/54e8488f29ec4cfe9d441430a9817ec7.mp4
+src_fps: 15.0, src_frame_count: 150
+fps_override: None, cap_rec_fps: 30.0
+Using duration_override: 1.808414, fps_out: 15.0 -> frames_needed: 27
+--- Process Video File Request ---
+fast_mode: True, session_id: 045ed871ad6e45adb6fa8551270e9909
+duration_override (raw): 1.826969
+video_path: temp_videos/54e8488f29ec4cfe9d441430a9817ec7.mp4
+src_fps: 15.0, src_frame_count: 150
+fps_override: None, cap_rec_fps: 30.0
+Using duration_override: 1.826969, fps_out: 15.0 -> frames_needed: 27
+--- Process Video File Request ---
+fast_mode: True, session_id: 4616af19de1c4243870e1acff939a11a
+duration_override (raw): 10
+video_path: temp_videos/54e8488f29ec4cfe9d441430a9817ec7.mp4
+src_fps: 15.0, src_frame_count: 150
+fps_override: None, cap_rec_fps: 30.0
+Using duration_override: 10, fps_out: 15.0 -> frames_needed: 150
+--- Process Video File Request ---
+fast_mode: True, session_id: dc412a22d1a347e7a129f4023e1cc130
+duration_override (raw): 6.010226
+video_path: temp_videos/fd7d05550c4141f6aac9e96193b6c2b6.mp4
+src_fps: 15.0, src_frame_count: 150
+fps_override: None, cap_rec_fps: 30.0
+Using duration_override: 6.010226, fps_out: 15.0 -> frames_needed: 90
+--- Process Video File Request ---
+fast_mode: True, session_id: c1685830a9104b2fa4e10ffef6fa7e18
+duration_override (raw): 2.214338
+video_path: temp_videos/136428ae63d04777a9ebdb9b726c9288.mp4
+src_fps: 15.0, src_frame_count: 150
+fps_override: None, cap_rec_fps: 30.0
+Using duration_override: 2.214338, fps_out: 15.0 -> frames_needed: 33
+--- Process Video File Request ---
+fast_mode: True, session_id: 809d9c98089d404e876a62e4e5e317ac
+duration_override (raw): 9.136326
+video_path: temp_videos/65b0d79d6ba54555a23b6c4514331ced.mp4
+src_fps: 15.0, src_frame_count: 150
+fps_override: None, cap_rec_fps: 30.0
+Using duration_override: 9.136326, fps_out: 15.0 -> frames_needed: 137
+--- Process Video File Request ---
+fast_mode: True, session_id: 757e022f3af4453da4b585f059760f2b
+duration_override (raw): 10
+video_path: temp_videos/96413fa4ba2c4a87a5a486ca00e5482b.mp4
+src_fps: 15.0, src_frame_count: 150
+fps_override: None, cap_rec_fps: 30.0
+Using duration_override: 10, fps_out: 15.0 -> frames_needed: 150
+--- Process Video File Request ---
+fast_mode: True, session_id: c7af1f558e6643ddb5e511442ca7065c
+duration_override (raw): 1.861858
+video_path: temp_videos/c371bd6ba0444b8bac5eeadf943e794d.mp4
+src_fps: 15.0, src_frame_count: 150
+fps_override: None, cap_rec_fps: 30.0
+Using duration_override: 1.861858, fps_out: 15.0 -> frames_needed: 28

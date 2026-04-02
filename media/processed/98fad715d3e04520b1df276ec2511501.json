@@ -1,0 +1,20 @@
+{
+    "detections": [
+        {
+            "class": "english grain aphid",
+            "class_en": "english grain aphid",
+            "cls_id": 0,
+            "confidence": 0.518,
+            "bbox": {
+                "xmin": 449,
+                "ymin": 324,
+                "xmax": 485,
+                "ymax": 353
+            }
+        }
+    ],
+    "inference_time": "588.0ms",
+    "category_counts": {
+        "english grain aphid": 1
+    }
+}

@@ -1,0 +1,18 @@
+names:
+- Using_phone
+- bend
+- book
+- bow_head
+- hand-raising
+- phone
+- raise_head
+- reading
+- sleep
+- turn_head
+- upright
+- writing
+nc: 12
+path: E:\桌面上的文件\yolo_student_behavior_detectioni\train_data
+test: ../test/images
+train: ../train/images
+val: ../valid/images
